@@ -102,4 +102,24 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
 | ¿Se sigue utilizando? | Sí, aunque mucho menos que antes, todavía se utiliza en algunos entornos educativos y mediante lenguajes derivados como Object Pascal. |
 | Ejemplo de uso | Pascal se utiliza para enseñar los fundamentos de programación, como variables, condicionales, ciclos y funciones. |
 
+### COBOL
+
+| Aspecto | Información |
+|---|---|
+| Año de creación | 1959 |
+| Creador o institución | Grace Hopper, junto con otros especialistas de la industria y el gobierno de Estados Unidos. |
+| ¿Para qué fue creado? | Fue creado para procesar grandes cantidades de información comercial y administrativa, especialmente en empresas y organismos gubernamentales. |
+| Característica principal | Su principal característica es su orientación al procesamiento de datos y transacciones, además de tener una sintaxis relativamente cercana al lenguaje inglés |
+| ¿Para qué se utiliza actualmente? | Se utiliza principalmente en bancos, compañías de seguros, sistemas gubernamentales y grandes sistemas empresariales que manejan enormes cantidades de transacciones. |
+| ¿Se sigue utilizando? | Sí, COBOL todavía se utiliza, especialmente en sistemas antiguos pero críticos que siguen funcionando en instituciones financieras y gubernamentales. |
+| Ejemplo de uso | Un banco puede utilizar COBOL para procesar transacciones, administrar cuentas y realizar operaciones financieras. |
+
+## Fuentes de información
+
+* Python Panamá
+https://pythonpanama.org/blog/historia-python
+
+* Geeksforgeeks
+https://www-geeksforgeeks-org.translate.goog/java/the-complete-history-of-java-programming-language/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sge&_x_tr_hist=true
+
 
