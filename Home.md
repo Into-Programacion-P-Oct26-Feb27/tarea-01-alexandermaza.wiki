@@ -122,4 +122,43 @@ https://pythonpanama.org/blog/historia-python
 * Geeksforgeeks
 https://www-geeksforgeeks-org.translate.goog/java/the-complete-history-of-java-programming-language/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sge&_x_tr_hist=true
 
+* DinaHosting
+https://dinahosting.com/blog/historia-del-lenguaje-de-programacion-c-por-que-sigue-estando-tan-presente/
 
+* Luisllamas
+https://www.luisllamas.es/cpp-historia-y-evolucion/
+
+* Joystick
+https://www.joystick.com.mx/historia-de-php-y-sus-ventajas-y-desventajas-y-para-que-se-usa-actualmente/
+
+* Britannica
+https://www.britannica.com/technology/Ruby-programming-language
+
+* IBM
+https://www-ibm-com.translate.goog/history/fortran?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sge
+
+* Embluemail
+https://www.embluemail.com/glosario/que-es/pascal
+
+* Museu Informatica 
+https://museo.inf.upv.es/cobol/
+
+
+## Preguntas Finales
+
+
+1. ¿Cuál es el lenguaje más antiguo de los investigados?
+
+* El mas antiguo de los lenguajes investigados es Fortran, creado en 1957.
+
+2. ¿Cuál es el lenguaje más reciente?
+
+* El lenguaje de programación más reciente es PHP, creado en 1995.
+
+3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+
+* Los lenguajes antiguos como COBOL y FORTRAN todavía se utilizan porque son confiables, eficientes y muchas empresas e instituciones mantienen sistemas importantes desarrollados con ellos.
+
+4. ¿Cómo comprobó que la información encontrada era confiable?
+
+* Porque pudimos evidenciar que varias paginas contienen exactamente la misma información y con ayuda de IA verificamos cada uno de lo datos de las paginas. Llegamos a la conlusión que son fuentes confiables y de información verídica. 
